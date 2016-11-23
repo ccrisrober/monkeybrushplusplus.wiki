@@ -1,6 +1,7 @@
 # About C++
 ## C++11
 ## nullptr over NULL
+We use a modern C++ version. Please, don't use NULL.
 ## Warning as errors
 Current CMake configuration match all warning as errors. Please, fix all warnings.
 
