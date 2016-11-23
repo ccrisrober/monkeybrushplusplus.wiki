@@ -9,13 +9,13 @@ Current CMake configuration match all warning as errors. Please, fix all warning
 Use trailing braces when defining blocks (Examples: Classes, namespaces, if, while, ...).
 
 Bad:
-```cplusplus
+```c++
 class MyClass {
 };
 ```
 
 Good:
-```cplusplus
+```c++
 class MyClass
 {
 };
@@ -24,13 +24,13 @@ class MyClass
 ## Always use blocks
 
 Bad:
-```cplusplus
+```c++
 while (i < 0)
    i--;
 ```
 
 Good:
-```cplusplus
+```c++
 while (i < 0)
 {
    i--;
